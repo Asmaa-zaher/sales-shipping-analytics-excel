@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='44' viewBox='0 0 900 44'>
+<line x1='60' y1='26' x2='840' y2='26' stroke='#38BDF8' stroke-opacity='0.3' stroke-dasharray='10 8'/>
+<g><rect x='-11' y='-10' width='22' height='19' rx='3' fill='none' stroke='#38BDF8' stroke-width='2'/><path d='M-11 -3 L0 2 L11 -3' fill='none' stroke='#38BDF8' stroke-width='2'/><path d='M0 2 V9' stroke='#38BDF8' stroke-width='2'/>
+<animateMotion path='M80 20 H 820' dur='5.5s' repeatCount='indefinite'/></g>
+</svg>
