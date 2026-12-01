@@ -1,33 +1,33 @@
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/banner.svg" width="100%" alt="sales-shipping-analytics-excel - animated banner" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/header.svg" width="100%" alt="Sales and shipping route-map header" />
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2C5364&center=true&vCenter=true&width=560&lines=Total+sales;Order+quantities;Shipping+costs;Profit+margins+and+regional+sales)](https://github.com/Asmaa-zaher/sales-shipping-analytics-excel)
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-</div>
-
-## Overview
+## Stop 1 · Origin — the shipment
 
 An interactive dashboard monitoring **total sales, order quantities, shipping costs, profit margins and regional sales**.
 
-## What I built
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
+
+## Stop 2 · In transit — the build
 
 - Dataset cleaned and normalized
 - Structured data model built with advanced Excel tools
 
-## Tools and skills
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
-Excel, Advanced Excel tools
+## Stop 3 · The fleet — tools
 
-## Dashboard preview
+`Excel` · `Advanced Excel tools`
+
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
+
+## Destination — the dashboard
 
 <!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
 > 🖼️ Dashboard images coming soon.
 
-## About the author
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
-Built by [Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More projects on my [GitHub profile](https://github.com/Asmaa-zaher).
+## Route logged by
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f2c811,50:2c5364,100:0f2027&height=80&section=footer" width="100%" alt="" />
+[Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More journeys on her [GitHub profile](https://github.com/Asmaa-zaher).
