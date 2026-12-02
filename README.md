@@ -23,8 +23,9 @@ An interactive dashboard monitoring **total sales, order quantities, shipping co
 
 ## Destination — the dashboard
 
-<!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
-> 🖼️ Dashboard images coming soon.
+<p align="center">
+  <img src="images/dashboard-1-sales-shipping.jpg" alt="Sales and shipping dashboard" width="92%" />
+</p>
 
 <img src="https://raw.githubusercontent.com/Asmaa-zaher/sales-shipping-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
